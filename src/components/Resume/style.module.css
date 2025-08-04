@@ -1,0 +1,66 @@
+.container{
+    padding-top: 300px;
+    padding-left: 100px;
+    padding-bottom: 200px;
+    display: flex;
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 50px;
+}
+@media (max-width: 768px) {
+    .container {
+        flex-direction: column;
+        align-items: center;
+        padding-top: 100px;
+    }
+}
+
+@media screen and (min-width: 1024px) {
+    .container {
+        padding-top: 600px;
+    }
+}
+
+.text{
+    padding-top: 20px;
+    width: 750px;
+    line-height: 1.6;
+    font-weight: 400;
+    font-family: 'Sora', sans-serif;
+    gap: 30px;
+}
+
+.hardskills{
+    width: 100%;
+    margin-left: 50px;
+    font-family: 'Sora', sans-serif;
+    font-weight: 600;
+}
+
+.highlight {
+  background: linear-gradient(90deg, #5B88B2 0%, #5B88B2 100%);
+  background-size: 100% 100%;
+  background-repeat: no-repeat;
+  animation: marcaTexto 1s ease forwards;
+}
+
+@keyframes marcaTexto {
+  0% {
+    background-size: 0% 100%;
+  }
+  100% {
+    background-size: 100% 100%;
+  }
+}
+
+.icons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.icons img {
+  width: 60px;
+  height: 60px;
+}
